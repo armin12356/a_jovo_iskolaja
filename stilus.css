@@ -1,0 +1,28 @@
+body {
+    background-color: antiquewhite;
+}
+#tarolo {
+
+    background-color: red;
+    color: antiquewhite;
+    width: 80%;/* width mindig százalékosan add meg */
+    max-width: 800px;
+    margin: auto;/* a tároló a böngésző közepére kerül */
+    padding: 10px;
+}
+
+#menu a{
+
+    text-decoration: none;
+    color: blueviolet;
+    background-color: rgb(91, 170, 11);
+    border: 2px solid greenyellow;
+    padding:5px 10px 5px 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+#menu a:hover{
+    color: gold;
+    background-color: orangered;
+}
