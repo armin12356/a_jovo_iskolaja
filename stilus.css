@@ -39,3 +39,14 @@ p {
     font-style: italic;
     font-weight: bold;
 }
+
+h3{
+    color: blue;
+    border: 3px;
+    padding: 5px;
+}
+
+img{
+    width: 300px;
+    border-style: dotted;
+}
